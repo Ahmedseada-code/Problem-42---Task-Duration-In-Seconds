@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem #42 - Task Duration In Seconds/Problem #42 - Task Duration In Seconds.vcxproj" />
+</Solution>
